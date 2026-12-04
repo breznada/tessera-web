@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tesserait.cz/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://tesserait.cz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesserait.cz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesserait.cz/"/>
+  </url>
+  <url>
+    <loc>https://tesserait.cz/kontakt.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://tesserait.cz/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesserait.cz/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesserait.cz/kontakt.html"/>
+  </url>
+  <url>
+    <loc>https://tesserait.cz/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://tesserait.cz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesserait.cz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesserait.cz/"/>
+  </url>
+  <url>
+    <loc>https://tesserait.cz/en/contact.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://tesserait.cz/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesserait.cz/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesserait.cz/kontakt.html"/>
+  </url>
+</urlset>
