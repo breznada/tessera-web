@@ -64,6 +64,8 @@ a{color:inherit}
 /* The lockup is the original artwork. Its alpha was solved from the two supplied
    versions: the middle diamond is a hole, so the ground shows through, and the
    wordmark and centre pip invert between the light and dark lockups. */
+/* text equivalent of the logo image: read by crawlers and screen readers, never shown */
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
 .brand{display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px;text-decoration:none}
 .lockup{display:block;height:38px;aspect-ratio:578/154;
   background:var(--lockup-img) left center/contain no-repeat}
